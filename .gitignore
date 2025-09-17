@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pytest_cache/
+
+# Virtual env
+venv/
+env/
+.venv/
+
+# Environment variables / secrets
+.env
+.env.* 
+
+# IDE/editor
+.vscode/
+.idea/
+*.swp
+
+# System
+.DS_Store
+Thumbs.db
+
+# Logs and DB
+*.log
+*.sqlite3
+
+# Generated files (invoices)
+invoices/
+static/invoices/
+
+# Python bytecode
+*.pyc
+
+# OS files
+desktop.ini

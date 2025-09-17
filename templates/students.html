@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block title %}Students Payment Status{% endblock %}
+
+{% block content %}
+<h2>Students Payment Status</h2>
+<table>
+    <tr>
+        <th>Student Name</th>
+        <th>Email</th>
+        <th>Phone</th>
+        <th>Payment Month</th>
+        <th>Status</th>
+        <th>Amount</th>
+    </tr>
+    {% for row in data %}
+    <tr>
+        <td>{{ row.full_name }}</td>
+        <td>{{ row.email }}</td>
+        <td>{{ row.phno }}</td>
+        <td>{{ row.payment_month }}</td>
+        <td class="{{ 'paid' if row.status =='PAID' else 'UNPAID' }}">
+            {{ 'Paid' if row.is_paid else 'Unpaid' }}
+        </td>
+        <td>{{ row.amount }}</td>
+    </tr>
+    {% endfor %}
+</table>
+{% endblock %}

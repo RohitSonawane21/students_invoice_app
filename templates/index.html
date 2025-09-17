@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+
+{% block title %}Home- Student Invoice App{% endblock %}
+
+{% block content %}
+<h2>Welcome to the Student Invoice App 🚀</h2>
+<p>Use the navigation above to view students and their payment status.</p>
+<a href="{{ url_for('students') }}">View Students</a>
+{% endblock %}
